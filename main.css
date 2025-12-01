@@ -1,0 +1,930 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+
+}
+
+body{
+    color: white;
+    background-color: black;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    animation-name: animes;
+    animation-duration: 2s;
+   
+}
+
+.nav_icon i{
+    display: none;
+}
+
+.nav ul li{
+     color: rgb(255, 255, 255);
+}
+
+.nav h1{
+    color: white;
+}
+
+.nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 1.7em;
+}
+
+.nav ul :hover{
+    text-decoration: underline;
+    color: red;
+}
+
+.nav button{
+    padding: 7px 20px;
+    border: 2px solid rgb(255, 255, 255);
+    color: black;
+    font-size: 0.9em;
+    background-color:transparent;
+    border-radius: 20px;
+    color: rgb(255, 0, 0);
+}
+
+.hero_section{
+    background-image: url(resize_p90481883_highres_the-all-new-bmw-m2-c.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+
+}
+
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 40px;
+}
+
+/* #vidio_bg{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    object-fit: cover;
+}
+
+.video_info{
+    z-index: 100;
+    position: relative;
+    color: white;
+    text-align: center;
+} */
+
+.hero_left{
+    margin-top: 10px;
+}
+
+.hero_left p{
+    color: gold;
+}
+
+.right_hero h1{
+    font-size: 1.2em;
+}
+
+.right_hero h2{
+    font-size: 1em;
+}
+
+
+.right_hero{
+    margin-top: 8px;
+    background-color: azure;
+    color: black;
+    width: 200px;
+}
+
+/* .right_hero img{
+    margin-top: 120px;
+} */
+
+.hero_left h1{
+    width: 350px;
+    margin-top: 10px;
+    color: white;
+}
+
+.hero_left button{
+    padding: 10px 20px;
+    border: none;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    margin-top: 20px;
+    background-color: red;
+}
+
+.about{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 40px;
+    overflow: hidden;
+}
+
+
+.about p{
+    width: 350px;
+    margin-top: 20px;
+}
+
+.right_about{
+    animation-name: anim;
+    animation-duration: 4s;
+
+}
+
+
+.left_about img{
+    animation-name: anime;
+    animation-duration: 4s;
+
+}
+
+
+/* .about:hover .left_about{
+    transform: translatex(570px);
+
+} */
+
+@keyframes anime{
+from{
+   transform: translate(-600px);
+}
+to{
+   transform: translate(0);
+}
+
+}
+
+
+
+
+@keyframes anim{
+from{
+   transform: translate(600px);
+}
+to{
+   transform: translate(0);
+}
+
+}
+
+
+.left_about h1{
+    width: 400px;
+    margin-top: 10px;
+    font-size: 1.2em;
+}
+
+
+
+.left_about h2{
+    font-size: 2em;
+}
+
+.icon p{
+    width: 250px;
+    font-size: 1.8em;
+    color: rgb(214, 215, 216);
+    margin-top: 10px;
+}
+
+
+.explore{
+    text-align: center;
+    color: red;
+}
+
+.great_price{
+    display: grid;
+    grid-template-columns: 250px 250px 250px 250px;
+    justify-content: space-between;
+    padding: 20px 40px;
+    row-gap: 70px;
+    column-gap: 20px;
+    color: rgb(255, 249, 249);
+    
+}
+
+
+.price{
+    text-align: center;
+    height: 70vh;
+    background-color: rgb(26, 28, 28);
+    border-radius: 20px;
+
+}
+
+.great_price .price:hover {
+    transform: scale(0.9);
+    background-color: rgb(72, 72, 177);
+}
+
+.price img{
+    width: 250px;
+    border-radius: 20px;
+}
+
+.text p{
+    color: rgb(165, 167, 167);
+    font-size: 1.em;
+}
+
+#image{
+    width: 250px;
+    height: 29vh;
+}
+
+.model{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    padding: 30px;
+}
+
+.gaari p{
+    font-size: 0.8em;
+    
+}
+
+.view{
+    display: flex;
+    gap: 20px;
+    padding: 6px 30px;
+}
+
+hr{
+    margin-top: 10px;
+    width: 200px;
+    margin-left: 30px;
+}
+
+.view h1{
+    font-size: 1em;
+}
+
+.buying button{
+    padding: 5px 20px;
+    border: none;
+    font-size: 0.9em;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+}
+
+.online{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 40px;
+    overflow: hidden;
+}
+
+.online_left{
+    margin-top: 30px;
+    animation-name: anims;
+    animation-duration: 4s;
+}
+
+
+@keyframes anims{
+from{
+   transform: translate(-600px);
+}
+to{
+   transform: translate(0);
+}
+
+}
+
+
+.online_left h1{
+    width: 300px;
+    font-size: 2em;
+}
+
+.online_left p{
+    width: 350px;
+    margin-top: 10px;
+    font-size: 0.9em
+}
+
+.online_left button{
+    padding: 15px 25px;
+    border: none;
+    background-color: rgb(111, 0, 255);
+    color: white;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.online_left i{
+    font-size: 1.5em;
+    margin-left: 10px;
+}
+
+.online_right img{
+    width: 600px;
+    animation-name: animss;
+    animation-duration: 4s;
+}
+
+
+
+
+@keyframes animss{
+from{
+   transform: translate(600px);
+}
+to{
+   transform: translate(0);
+}
+
+}
+
+
+
+.wash{
+    text-align: center;
+    font-size: 2em;
+    color: red;
+}
+
+.car_wash{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 40px;
+    overflow: hidden;
+}
+
+
+.left_wash img{
+    width: 500px;
+    animation-name: laas;
+    animation-duration: 4s;
+}
+
+
+
+@keyframes laas{
+from{
+   transform: translate(-600px);
+}
+to{
+   transform: translate(0);
+}
+
+}
+
+.right_wash h1{
+    width: 300px;
+    font-size: 2em;
+    margin-top: 10px;
+}
+
+
+
+.right_wash{
+  animation-duration: 4s;
+  animation-name: las;
+}
+
+
+@keyframes las{
+from{
+   transform: translate(600px);
+}
+to{
+   transform: translate(0);
+}
+
+}
+
+.right_wash p{
+    width: 300px;
+    font-size: 1em;
+    margin-top: 10px;
+}
+
+.right_wash h2{
+    margin-top: 20px;
+}
+
+
+#tan{
+    color: red;
+}
+
+
+.right_wash button{
+    padding: 10px 20px;
+    border: none;
+    background-color: red;
+    border-radius: 10px;
+    color: white;
+    margin-top: 25px;
+}
+
+
+.best{
+    text-align: center;
+}
+
+.best h1{
+    font-size: 2em;
+}
+
+.best p{
+    width: 420px;
+    font-size: 1.1em;
+    color: rgb(122, 120, 120);
+    margin-left: 34%;
+    margin-top: 7px;
+}
+
+.car_washing{
+    text-align: center;
+    width: 350px;
+    height: 65vh;
+    background-color: rgb(136, 129, 129);
+}
+
+
+
+.car_washing:hover{
+    transform: scale(1.1);
+}
+
+.car_washing img{
+    width: 350px;
+
+}
+
+.car_washing h1{
+    background-color: red;
+    border-radius: 50px;
+    height: 8vh;
+    margin-top: -5px;
+
+}
+
+.car_washing h1:hover{
+    background-color: yellow;
+    color: black;
+}
+
+.washing{
+    display: grid;
+    grid-template-columns: 400px 400px 400px;
+    justify-content: space-between;
+    row-gap: 50px;
+    padding: 30px 40px;
+    column-gap: 10px;
+
+}
+
+.car_washing p{
+    width: 86%;
+    font-size: 1em;
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 40px;
+    overflow: hidden;
+}
+
+.left_side{
+    position: relative;
+    animation-name: last;
+    animation-duration: 4s;
+}
+
+
+
+@keyframes last{
+from{
+   transform: translate(-600px);
+}
+to{
+   transform: translate(0);
+}
+
+}
+
+
+
+.left_side .side img{
+    position: absolute;
+    width: 260px;
+    left: 65%;
+    bottom: 25%;
+    height: 45vh; 
+    border-radius: 20px;
+    border: 2px solid rgb(223, 39, 39);
+    padding: 5px 5px;
+    background-color: rgb(255, 0, 0);
+   
+}
+
+
+.left_side img{
+    width: 350px;
+    border-radius: 20px;
+}
+
+.right_side h2{
+    color: rgb(244, 83, 3);
+    font-size: 2em;
+}
+
+.right_side h1{
+    width: 80%;
+    font-size: 1.8em;
+}
+
+.right_side{
+    margin-top: 90px;
+    margin-left: 300px;
+    animation-name: lasta;
+    animation-duration: 4s;
+}
+
+
+@keyframes lasta{
+from{
+   transform: translate(600px);
+}
+to{
+   transform: translate(0);
+}
+
+}
+
+
+
+.right_side .text{
+    margin-top: 20px;
+    width: 60%;
+}
+
+
+
+
+.right_side .right_icon{
+    margin-top: 20px;
+}
+
+.right_icon{
+    display: flex;
+}
+
+.right_icon i{
+    font-size: 1em;
+
+}
+
+.right_icon h1{
+    font-size: 1em;
+}
+
+.right_icon .qoraal{
+    margin-left: 15px;
+}
+
+.center{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.center p{
+    width: 650px;
+    margin-left: 25%;
+    margin-top: 7px;
+}
+
+.center h2{
+    font-size: 1em;
+    color: red;
+}
+
+.center img{
+    width: 90%;
+    height: 80vh;
+}
+
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 115px;
+    background-color:black;
+}
+
+
+.footer_left h1{
+    color: white;
+}
+
+.footer_left p{
+    width: 300px;
+    margin-top: 15px;
+    color: rgb(222, 218, 218);
+
+}
+
+.footer ul li{
+    list-style: none;
+    color: white;
+    margin-top: 7px;
+}
+
+.footer h1{
+    color: white;
+}
+
+
+.laast{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 40px;
+    background-color: black;
+}
+
+.laast ul{
+    display: flex;
+    gap: 30px;
+}
+
+#hrhr{
+    width: 95%;
+    
+}
+
+
+
+
+
+@media(max-width: 480px){
+    .nav_icon i{
+        display: flex;
+    }
+    .nav ul{
+        display: none;
+    }
+    .nav h1{
+        margin-top: 3px;
+    }
+.hero{
+    display: block;
+    padding: 0;
+    padding: 4px 40px;
+}
+
+.right_hero{
+    margin-top: 30px;
+}
+
+.nav_icon i{
+    font-size: 2.4em;
+    margin-left: 20%;
+  }
+
+    .nav button{
+        display: none;
+    }
+
+    .hero_section{
+        background-size:contain;
+    }
+
+    .hero_left p{
+        font-size: 1.6em;
+        margin-top: 150px;
+        
+    }
+
+    .icon p{
+        margin-top: -1px;
+        margin-top: 6px;
+    }
+
+    .left_about img{
+        width: 250px;
+    }
+
+    .great_price{
+        display: block;
+
+    }
+
+    .great_price{
+        display: grid;
+        grid-template-columns: 300px;
+    }
+    
+    .car_wash{
+        display: block;
+    }
+
+    .left_wash img{
+        width: 250px;
+    }
+
+    .best p{
+        margin-left: 0;
+        width: 350px;
+        margin-left: 25px;
+    }
+
+    .washing{
+        display: block;
+    }
+
+    .washing{
+        display: grid;
+        grid-template-columns: 250px;
+        margin-top: 40px;
+    }
+
+    .left_side{
+        position: relative;
+    }
+
+    .left_side img{
+        width: 280px;
+        height: 80vh;
+        margin-top: 40px;
+    }
+
+    .left_side .side img{
+        position: absolute;
+        bottom: 65%;
+        width: 150px;
+        height: 30vh;
+    }
+
+    .center h2{
+        font-size: 2em;
+        margin-top: -490px;
+
+    }
+
+    .center p{
+        width: 300px;
+        margin-top: 30px;
+        margin-left: 0;
+        margin-left: 30px;
+    }
+
+    .footer{
+        display: block;
+    }
+
+    .footer{
+        display: grid;
+        grid-template-columns: 200px 200px;
+        padding: 0;
+        padding: 20px 10px;
+    }
+}
+
+
+
+@media(min-width: 390px)and(max-width:769px){
+    .nav_icon i{
+        display: flex;
+    }
+    .nav ul{
+        display: none;
+    }
+    .nav h1{
+        margin-top: 3px;
+    }
+.hero{
+    display: block;
+    padding: 0;
+    padding: 4px 40px;
+}
+
+.right_hero{
+    margin-top: 30px;
+}
+
+.nav_icon i{
+    font-size: 2.4em;
+    margin-left: 20%;
+  }
+
+    .nav button{
+        display: none;
+    }
+
+    .hero_section{
+        background-size:contain;
+    }
+
+    .hero_left p{
+        font-size: 1.6em;
+        margin-top: 150px;
+        
+    }
+
+    .icon p{
+        margin-top: -1px;
+        margin-top: 6px;
+    }
+
+    .left_about img{
+        width: 250px;
+    }
+
+    .great_price{
+        display: block;
+
+    }
+
+    .great_price{
+        display: grid;
+        grid-template-columns: 300px;
+    }
+    
+    .car_wash{
+        display: block;
+    }
+
+    .left_wash img{
+        width: 250px;
+    }
+
+    .best p{
+        margin-left: 0;
+        width: 350px;
+        margin-left: 25px;
+    }
+
+    .washing{
+        display: block;
+    }
+
+    .washing{
+        display: grid;
+        grid-template-columns: 250px;
+        margin-top: 40px;
+    }
+
+    .left_side{
+        position: relative;
+    }
+
+    .left_side img{
+        width: 280px;
+        height: 80vh;
+        margin-top: 40px;
+    }
+
+    .left_side .side img{
+        position: absolute;
+        bottom: 65%;
+        width: 150px;
+        height: 30vh;
+    }
+
+    .center h2{
+        font-size: 2em;
+        margin-top: -490px;
+
+    }
+
+    .center p{
+        width: 300px;
+        margin-top: 30px;
+        margin-left: 0;
+        margin-left: 30px;
+    }
+
+    .footer{
+        display: block;
+    }
+
+    .footer{
+        display: grid;
+        grid-template-columns: 200px 200px;
+        padding: 0;
+        padding: 20px 10px;
+    }
+}

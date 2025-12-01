@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orders / Bookings</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#f5f6fa;
+        
+    }
+      .dashboard {
+            width: 250px;
+            background: #1e293b;
+            height: 100vh;
+            padding: 20px;
+            color: white;
+            position: fixed;
+            margin-top: -10px;
+            margin-left: -10px;
+        }
+        .dashboard h2 { 
+            margin-bottom: 20px; }
+       .dashboard .left a {
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+            color: #cbd5e1;
+            border-radius: 6px;
+            margin-bottom: 5px;
+           
+        }
+       .dashboard .left  a:hover { background: #334155; }
+    .orders-container{
+        background:#fff;
+        padding:25px;
+        border-radius:10px;
+        box-shadow:0 2px 5px rgba(0,0,0,0.1);
+        margin-left: 300px;
+    }
+    h2{
+        margin-bottom:20px;
+    }
+    table{
+        width:100%;
+        border-collapse:collapse;
+    }
+    table thead{
+        background:#334155; ;
+        color:#fff;
+    }
+    table th, table td{
+        padding:12px 15px;
+        border-bottom:1px solid #ddd;
+        text-align:left;
+    }
+    .status-pending{
+        color:#d63031;
+        font-weight:bold;
+    }
+    .status-confirmed{
+        color:#27ae60;
+        font-weight:bold;
+    }
+    .status-completed{
+        color:#0984e3;
+        font-weight:bold;
+    }
+    .action-btn{
+        padding:7px 12px;
+        border:none;
+        background:#0984e3;
+        color:#fff;
+        border-radius:5px;
+        cursor:pointer;
+    }
+</style>
+</head>
+<body>
+     <div class="dashboard">
+        <h2>Orders</h2>
+        <div class="left">
+            <a href="dashboard.html">🏠 Dashboard </a>
+            <a href="car.html">🚗 Cars List</a>
+            <a href="new.html">➕ Add New Car</a>
+            <a href="customer.html">👥 Customers</a>
+            <a href="order.html">📦 Orders / Bookings</a>
+            <a href="messages.html">📩 Messages</a>
+            <a href="settings.html">⚙️ Settings</a>
+            <a href="logout.html">🔌 Logout</a>
+        </div>
+    </div>
+<div class="orders-container">
+    <h2>Orders / Bookings</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Customer</th>
+                <th>Car Model</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Abdi Ali</td>
+                <td>Toyota Corolla 2018</td>
+                <td>2025-01-10</td>
+                <td class="status-pending">Pending</td>
+                <td><button class="action-btn">View</button></td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Hodan Farah</td>
+                <td>Honda Civic 2020</td>
+                <td>2025-02-03</td>
+                <td class="status-confirmed">Confirmed</td>
+                <td><button class="action-btn">View</button></td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Mohamed Yusuf</td>
+                <td>Nissan Patrol 2021</td>
+                <td>2025-03-12</td>
+                <td class="status-completed">Completed</td>
+                <td><button class="action-btn">View</button></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>

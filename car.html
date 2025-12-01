@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dahboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="dashboard">
+        <h2>Cars List</h2>
+        <div class="left">
+            <a href="dashboard.html">🏠 Dashboard </a>
+            <a href="car.html">🚗 Cars List</a>
+            <a href="new.html">➕ Add New Car</a>
+            <a href="customer.html">👥 Customers</a>
+            <a href="order.html">📦 Orders / Bookings</a>
+            <a href="messages.html">📩 Messages</a>
+            <a href="settings.html">⚙️ Settings</a>
+            <a href="#">🔌 Logout</a>
+        </div>
+    </div>
+        <div class="right">
+            <h1>Cars List</h1>
+            <div class="box">
+               <div class="boxOne">
+                <img src="toyoto.jpg" alt=""  width="90px" style="border-radius: 4px;"></td>
+              
+                <div>
+                    <h2>2000</h2>
+                    <p>Toyota Camry</p>
+                </div>
+               </div>
+               <div class="boxOne">
+                <td><img src="honda.jpg" width="70px" style="border-radius: 4px;" alt=""></td>
+                
+                <div>
+                    <h2>1500</h2>
+                    <p>Honda Civic</p>
+                </div>
+               </div>
+               <div class="boxOne">
+                  <td><img src="h.jpg" width="70px" height="50px" style="border-radius: 4px;" alt=""></td>
+            
+                <div>
+                    <h2>500</h2>
+                    <p> Ford Mustang</p>
+                </div>
+               </div>
+            </div>
+            <div class="box">
+               <div class="boxOne">
+                 <td><img src="mbw.jpg" width="70px" height="50px" style="border-radius: 4px;" alt=""></td>
+               
+                <div>
+                    <h2>2000</h2>
+                    <p>BMW</p>
+                </div>
+               </div>
+               <div class="boxOne">
+                <td><img src="audi.jpg" width="70px" height="50px" style="border-radius: 4px;" alt=""></td>
+                
+                <div>
+                    <h2>1500</h2>
+                    <p>Audi</p>
+                </div>
+               </div>
+               <div class="boxOne">
+                <td><img src="bu.jpg" width="70px" height="50px" style="border-radius: 4px;" alt=""></td>
+                
+                <div>
+                    <h2>500</h2>
+                    <p>Buggati</p>
+                </div>
+               </div>
+            </div>
+             <div class="tabel">
+            <div class="list">
+                <h1>Car list</h1>
+                <div>
+                   <form >
+                    <input type="text" placeholder="🔍 Search">
+                   </form>
+                </div>
+            </div>
+        </div>
+        
+        <table>
+            <tr>
+                <th>images</th>
+                <th>Car Name</th>
+                <th>Year</th>
+                <th>Price</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+               <td> <img src="toyoto.jpg" alt=""  width="70px" style="border-radius: 4px;"></td>
+                <td>Toyota Camry</td>
+                
+                <td>2022</td>
+                <td>$20,000</td>
+                <td><span class="status available">Available</span></td>
+                <td><i class="fa-solid fa-pen"></i><i class="fa-regular fa-trash-can"></i> <i class="fa-regular fa-eye"></i></td>
+            </tr>
+            <tr>
+                <td><img src="honda.jpg" width="70px" style="border-radius: 4px;" alt=""></td>
+                <td>Honda Civic</td>
+                <td>2023</td>
+                <td>$40,000</td>
+                <td><span class="status pending">Pending</span></td>
+                <td><i class="fa-solid fa-pen"></i><i class="fa-regular fa-trash-can"></i> <i class="fa-regular fa-eye"></i></td>
+            </tr>
+            </tr>
+            <tr>
+                <td><img src="h.jpg" width="70px" height="50px" style="border-radius: 4px;" alt=""></td>
+                <td>Ford Mustang</td>
+                <td>2020</td>
+                <td>$30,000</td>
+                <td><span class="status sold">Sold</span></td>
+                <td><i class="fa-solid fa-pen"></i><i class="fa-regular fa-trash-can"></i> <i class="fa-regular fa-eye"></i></td>
+            </tr>
+            <tr>
+                <td><img src="mbw.jpg" width="70px" height="50px" style="border-radius: 4px;" alt=""></td>
+                <td>2025 BMW</td>
+                <td>2025</td>
+                <td>$50,000</td>
+                <td><span class="status available">Available</span></td>
+                <td><i class="fa-solid fa-pen"></i><i class="fa-regular fa-trash-can"></i> <i class="fa-regular fa-eye"></i></td>
+            </tr>
+            <tr>
+                <td><img src="audi.jpg" width="70px" height="50px" style="border-radius: 4px;" alt=""></td>
+                <td>Audi</td>
+                <td>2025</td>
+                <td>$50,000</td>
+                <td><span class="status available">Available</span></td>
+                <td><i class="fa-solid fa-pen"></i><i class="fa-regular fa-trash-can"></i> <i class="fa-regular fa-eye"></i></td>
+            </tr>
+            <tr>
+                <td><img src="bu.jpg" width="70px" height="50px" style="border-radius: 4px;" alt=""></td>
+                <td>buggati</td>
+                <td>2025</td>
+                <td>$50,000</td>
+                <td><span class="status available">Available</span></td>
+                <td><i class="fa-solid fa-pen"></i><i class="fa-regular fa-trash-can"></i> <i class="fa-regular fa-eye"></i></td>
+            </tr>
+            </tr>
+        </table>
+        </div>
+       
+    </div>
+</body>
+</html>
+
+
+

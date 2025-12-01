@@ -1,0 +1,293 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+
+}
+
+body{
+    color: white;
+    background-color: black;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    animation-name: animes;
+    animation-duration: 2s;
+   
+}
+
+.nav_icon i{
+    display: none;
+}
+
+.nav ul li{
+     color: rgb(255, 255, 255);
+}
+
+.nav h1{
+    color: white;
+}
+
+.nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 1.7em;
+}
+
+.nav ul :hover{
+    text-decoration: underline;
+    color: red;
+}
+
+.nav button{
+    padding: 7px 20px;
+    border: 2px solid rgb(255, 255, 255);
+    color: black;
+    font-size: 0.9em;
+    background-color:transparent;
+    border-radius: 20px;
+    color: rgb(255, 0, 0);
+}
+
+.hero_section{
+    background-image: url(resize_p90481883_highres_the-all-new-bmw-m2-c.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+
+}
+
+.dram{
+    font-size: 9em;
+    margin-top: 50px;
+    text-shadow: 2px 2px 7px yellow;
+}
+
+
+.about{
+    display: flex;
+    justify-content: space-between;
+    padding: 150px 40px;
+    overflow: hidden;
+}
+
+
+.about p{
+    width: 350px;
+    margin-top: 20px;
+}
+
+.right_about{
+    animation-name: anim;
+    animation-duration: 4s;
+    margin-top: 80px;
+
+}
+
+
+.left_about img{
+    animation-name: anime;
+    animation-duration: 4s;
+
+}
+
+.center{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.center p{
+    width: 650px;
+    margin-left: 25%;
+    margin-top: 7px;
+}
+
+.center h2{
+    font-size: 1em;
+    color: red;
+}
+
+.center img{
+    width: 90%;
+    height: 80vh;
+}
+
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 115px;
+    background-color:black;
+}
+
+
+.footer_left h1{
+    color: white;
+}
+
+.footer_left p{
+    width: 300px;
+    margin-top: 15px;
+    color: rgb(222, 218, 218);
+
+}
+
+.footer ul li{
+    list-style: none;
+    color: white;
+    margin-top: 7px;
+}
+
+.footer h1{
+    color: white;
+}
+
+
+.laast{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 40px;
+}
+
+.laast ul{
+    display: flex;
+    gap: 30px;
+}
+
+#hrhr{
+    width: 95%;
+    
+}
+
+
+
+
+
+@media(max-width: 480px){
+    .nav_icon i{
+        display: flex;
+    }
+    .nav ul{
+        display: none;
+    }
+    .nav h1{
+        margin-top: 3px;
+    }
+.hero{
+    display: block;
+    padding: 0;
+    padding: 4px 40px;
+}
+
+.right_hero{
+    margin-top: 30px;
+}
+
+.nav_icon i{
+    font-size: 2.4em;
+    margin-left: 20%;
+  }
+
+    .nav button{
+        display: none;
+    }
+
+    .hero_section{
+        background-size:contain;
+    }
+
+    .hero_left p{
+        font-size: 1.6em;
+        margin-top: 150px;
+        
+    }
+
+    .icon p{
+        margin-top: -1px;
+        margin-top: 6px;
+    }
+
+    .left_about img{
+        width: 250px;
+    }
+
+    .great_price{
+        display: block;
+
+    }
+
+    .great_price{
+        display: grid;
+        grid-template-columns: 300px;
+    }
+    
+    .car_wash{
+        display: block;
+    }
+
+    .left_wash img{
+        width: 250px;
+    }
+
+    .best p{
+        margin-left: 0;
+        width: 350px;
+        margin-left: 25px;
+    }
+
+    .washing{
+        display: block;
+    }
+
+    .washing{
+        display: grid;
+        grid-template-columns: 250px;
+        margin-top: 40px;
+    }
+
+    .left_side{
+        position: relative;
+    }
+
+    .left_side img{
+        width: 280px;
+        height: 80vh;
+        margin-top: 40px;
+    }
+
+    .left_side .side img{
+        position: absolute;
+        bottom: 65%;
+        width: 150px;
+        height: 30vh;
+    }
+
+    .center h2{
+        font-size: 2em;
+        margin-top: -490px;
+
+    }
+
+    .center p{
+        width: 300px;
+        margin-top: 30px;
+        margin-left: 0;
+        margin-left: 30px;
+    }
+
+    .footer{
+        display: block;
+    }
+
+    .footer{
+        display: grid;
+        grid-template-columns: 200px 200px;
+        padding: 0;
+        padding: 20px 10px;
+    }
+}
+
+

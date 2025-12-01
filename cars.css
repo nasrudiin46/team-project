@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+
+}
+
+body{
+    color:white;
+    background-color: black;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    animation-name: animes;
+    animation-duration: 2s;
+   
+}
+
+.nav_icon i{
+    display: none;
+}
+
+.nav ul li{
+     color: rgb(255, 255, 255);
+}
+
+.nav h1{
+    color: white;
+}
+
+.nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 1.7em;
+}
+
+.nav ul :hover{
+    text-decoration: underline;
+    color: red;
+}
+
+.nav button{
+    padding: 7px 20px;
+    border: 2px solid rgb(255, 255, 255);
+    color: black;
+    font-size: 0.9em;
+    background-color:transparent;
+    border-radius: 20px;
+    color: rgb(255, 0, 0);
+}
+
+.hero_section{
+    background-image: url(resize_p90481883_highres_the-all-new-bmw-m2-c.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+
+}
+
+.dram{
+    font-size: 9em;
+    margin-top: 50px;
+    text-shadow: 2px 2px 7px yellow;
+}
+
+.explore{
+    text-align: center;
+    color: red;
+}
+
+.buying button{
+    background-color: red;
+    padding: 7px 20px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+
+
+.great_price{
+    display: grid;
+    grid-template-columns: 250px 250px 250px 250px;
+    justify-content: space-between;
+    padding: 20px 40px;
+    row-gap: 70px;
+    column-gap: 20px;
+    color: rgb(255, 249, 249);
+    
+}
+
+
+.price{
+    text-align: center;
+    height: 70vh;
+    background-color: rgb(26, 28, 28);
+    border-radius: 20px;
+
+}
+
+.great_price .price:hover {
+    transform: scale(0.9);
+    background-color: rgb(72, 72, 177);
+}
+
+.price img{
+    width: 250px;
+    border-radius: 20px;
+}
+
+.text p{
+    color: rgb(165, 167, 167);
+    font-size: 1.em;
+}
+
+#image{
+    width: 250px;
+    height: 29vh;
+}
+
+.model{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    padding: 30px;
+}
+
+.gaari p{
+    font-size: 0.8em;
+    
+}
+
+
+
+.center{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.center p{
+    width: 650px;
+    margin-left: 25%;
+    margin-top: 7px;
+}
+
+.center h2{
+    font-size: 1em;
+    color: red;
+}
+
+.center img{
+    width: 90%;
+    height: 80vh;
+}
+
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 115px;
+    background-color:black;
+}
+
+
+.footer_left h1{
+    color: white;
+}
+
+.footer_left p{
+    width: 300px;
+    margin-top: 15px;
+    color: rgb(222, 218, 218);
+
+}
+
+.footer ul li{
+    list-style: none;
+    color: white;
+    margin-top: 7px;
+}
+
+.footer h1{
+    color: white;
+}
+
+
+.laast{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 40px;
+    background-color: black;
+}
+
+.laast ul{
+    display: flex;
+    gap: 30px;
+
+}
+
+#hrhr{
+    width: 95%;
+    
+}
+

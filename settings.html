@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings</title>
+    <style>
+        * { margin: 0;
+             padding: 0;
+              box-sizing: border-box;
+               font-family: Arial; }
+        body { background: #f1f5f9;  }
+            .dashboard {
+            width: 250px;
+            background: #1e293b;
+            height: 100vh;
+            padding: 20px;
+            color: white;
+            position: fixed;
+            margin-top: -20px;
+        }
+        .dashboard h2 { 
+            margin-bottom: 20px; }
+       .dashboard .left a {
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+            color: #cbd5e1;
+            border-radius: 6px;
+            margin-bottom: 5px;
+           
+        }
+       .dashboard .left  a:hover { background: #334155; }
+       .setting{
+        margin-left: 300px;
+        margin-top: 20px;
+       }
+        .setting .title { font-size: 28px; margin-bottom: 20px; }
+
+        .settings-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 700px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section h2 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #1e293b;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #475569;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 12px 18px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button:hover { background: #1d4ed8; }
+    </style>
+</head>
+<body>
+ <div class="dashboard">
+        <h2>Settings</h2>
+        <div class="left">
+            <a href="dashboard.html">🏠 Dashboard </a>
+            <a href="car.html">🚗 Cars List</a>
+            <a href="new.html">➕ Add New Car</a>
+            <a href="customer.html">👥 Customers</a>
+            <a href="order.html">📦 Orders / Bookings</a>
+            <a href="messages.html">📩 Messages</a>
+            <a href="settings.html">⚙️ Settings</a>
+            <a href="logout.html">🔌 Logout</a>
+        </div>
+    </div>
+    <div class="setting">
+    <h1 class="title">Settings</h1>
+
+    <div class="settings-box">
+
+        <div class="section">
+            <h2>Account Settings</h2>
+            <label>Username</label>
+            <input type="text" placeholder="Enter username" />
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter email" />
+        </div>
+
+        <div class="section">
+            <h2>Password Change</h2>
+            <label>Current Password</label>
+            <input type="password" placeholder="Current password" />
+
+            <label>New Password</label>
+            <input type="password" placeholder="New password" />
+
+            <label>Confirm New Password</label>
+            <input type="password" placeholder="Confirm new password" />
+        </div>
+
+        <div class="section">
+            <h2>System Preferences</h2>
+            <label>Theme</label>
+            <select>
+                <option>Light Mode</option>
+                <option>Dark Mode</option>
+            </select>
+
+            <label>Language</label>
+            <select>
+                <option>English</option>
+                <option>Somali</option>
+            </select>
+        </div>
+
+        <button>Save Settings</button>
+
+    </div>,
+    </div>
+
+</body>
+</html>
